@@ -80,6 +80,6 @@ def renderQuad():
 
 if __name__ == "__main__":
     # renderSphere()
-    renderQuad()
+    # renderQuad()
 
 

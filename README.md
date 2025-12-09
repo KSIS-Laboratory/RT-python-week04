@@ -13,9 +13,13 @@ The codes were rewritten and modified from https://raytracing.github.io/books/Ra
 
 **Class assignment**
 
-1. Implement 'intersect()' method of the Sphere class.
-2. Implement calculations of the quad parameters.
-3. Implement 'intersect()' method of the Quad class.
-4. Render spheres using 'renderSphere()' function.
-5. Render quads using 'renderQuad()' function.
+1. Implement 'intersect()' method of the Sphere class. Then submit your edited code.
+
+2. Implement calculations of the quad parameters. Then submit your edited code.
+
+3. Implement 'intersect()' method of the Quad class. Then submit your edited code.
+
+4. Render spheres using 'renderSphere()' function. Then submit your rendered image ("week04_sphere.p ng").
+
+5. Render quads using 'renderQuad()' function. Then submit your rendered image ("week04_quad.png").
 
